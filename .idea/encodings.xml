@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/sales.parquet/part-00000-31f73eff-ed66-4040-968e-fdc0259551c6-c000.snappy.parquet" charset="UTF-16" />
+    <file url="file://$PROJECT_DIR$/sales.parquet/part-00001-31f73eff-ed66-4040-968e-fdc0259551c6-c000.snappy.parquet" charset="UTF-8" />
+  </component>
+</project>
